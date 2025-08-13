@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QuickBite - Online Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="image1.png" alt="Logo" class="logo">
+      <div class="title">QuickBite</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- LANDING SECTION -->
+  <div id="home" class="landing">
+    <div class="login-form">
+      <!-- Left: Login fields -->
+      <div class="form-left">
+        <h2>WELCOME</h2>
+        <form>
+          <input type="text" placeholder="Username" required>
+          <input type="password" placeholder="Password" required>
+          <div class="form-options">
+            <label><input type="checkbox"> Remember</label>
+            <a href="#">Forgot Password?</a>
+          </div>
+          <button type="submit">Sign In</button>
+          <p>Don't have an account? <a href="#">Register</a></p>
+        </form>
+      </div>
+      <!-- Right: Illustration -->
+      <div class="form-right">
+        <img src="image2.png" alt="Login Illustration">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="content">
+    <h2>Menu</h2>
+    <p>Explore our delicious menu with a variety of cuisines to satisfy your cravings!</p>
+    <div class="menu-items">
+      <div class="menu-item">
+        <h3>Margherita Pizza</h3>
+        <p>Classic delight with 100% real mozzarella cheese and fresh basil.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Chicken Biryani</h3>
+        <p>Fragrant basmati rice cooked with tender chicken and aromatic spices.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Veggie Burger</h3>
+        <p>Grilled veggie patty with lettuce, tomato, and our special sauce.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Pasta Alfredo</h3>
+        <p>Creamy Alfredo sauce tossed with penne and parmesan cheese.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERS SECTION -->
+  <section id="offers" class="content">
+    <h2>Offers</h2>
+    <p>Check out our latest offers and discounts to save more on your orders.</p>
+    <div class="offers-list">
+      <div class="offer">
+        <h3>50% Off on First Order</h3>
+        <p>Sign up and get half off your first meal with us!</p>
+      </div>
+      <div class="offer">
+        <h3>Free Delivery</h3>
+        <p>Enjoy free delivery on all orders above $20.</p>
+      </div>
+      <div class="offer">
+        <h3>Combo Deals</h3>
+        <p>Order any pizza and get a drink at just $1 extra.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="content">
+    <h2>Contact Us</h2>
+    <p>Have questions or feedback? Reach out to us and we'll be happy to help!</p>
+    <div class="contact-info">
+      <p><strong>Email:</strong> support@quickbite.com</p>
+      <p><strong>Phone:</strong> +1 234 567 8901</p>
+      <p><strong>Address:</strong> 123 Foodie Lane, Flavor Town, USA</p>
+    </div>
+    <form class="contact-form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+</body>
+</body>
+<script>
+// Smooth scroll for nav links
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (href.startsWith('#')) {
+      e.preventDefault();
+      const target = document.querySelector(href);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  });
+});
+</script>
+</html>
